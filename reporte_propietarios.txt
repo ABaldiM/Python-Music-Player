@@ -1,0 +1,127 @@
+	 Reporte de propietarios
+___________________________________________________________________________________
+	Codigo de propietario: 1234 
+	Nombre de la propietario: Juan Perez 
+	Numero de membresia del propietario: 1234 
+	Estado de membresia: 1 
+___________________________________________________________________________________
+	Codigo de propietario: 45780 
+	Nombre de la propietario: Carlos Mora 
+	Numero de membresia del propietario: 45780 
+	Estado de membresia: 1 
+___________________________________________________________________________________
+	Codigo de propietario: 231 
+	Nombre de la propietario: Maria Gonzalez 
+	Numero de membresia del propietario: 231 
+	Estado de membresia: 0 
+___________________________________________________________________________________
+	Codigo de propietario: 50129 
+	Nombre de la propietario: Ana Torres 
+	Numero de membresia del propietario: 50129 
+	Estado de membresia: 0 
+___________________________________________________________________________________
+	Codigo de propietario: 654 
+	Nombre de la propietario: Jose Patiño 
+	Numero de membresia del propietario: 654 
+	Estado de membresia: 1 
+___________________________________________________________________________________
+	Codigo de propietario: 88547 
+	Nombre de la propietario: Andres Baldi 
+	Numero de membresia del propietario: 88547 
+	Estado de membresia: 0 
+___________________________________________________________________________________
+	Codigo de propietario: 79310 
+	Nombre de la propietario: Carlos Mora 
+	Numero de membresia del propietario: 79310 
+	Estado de membresia: 0 
+___________________________________________________________________________________
+	Codigo de propietario: 12345 
+	Nombre de la propietario: Jose 
+	Numero de membresia del propietario: 12345 
+	Estado de membresia: 1 
+___________________________________________________________________________________
+	Codigo de propietario: 1 
+	Nombre de la propietario: Propietario 
+	Numero de membresia del propietario: 1 
+	Estado de membresia: 1 
+___________________________________________________________________________________
+	Codigo de propietario: 2 
+	Nombre de la propietario: Propietario2 
+	Numero de membresia del propietario: 2 
+	Estado de membresia: 0 
+___________________________________________________________________________________
+	Codigo de propietario: 3 
+	Nombre de la propietario: Propietario3 
+	Numero de membresia del propietario: 3 
+	Estado de membresia: 1 
+___________________________________________________________________________________
+	Codigo de propietario: 4 
+	Nombre de la propietario: Propietario4 
+	Numero de membresia del propietario: 4 
+	Estado de membresia: 0 
+___________________________________________________________________________________
+	Codigo de propietario: 5 
+	Nombre de la propietario: Propietario5 
+	Numero de membresia del propietario: 5 
+	Estado de membresia: 1 
+___________________________________________________________________________________
+	Codigo de propietario: 6 
+	Nombre de la propietario: Propietario6 
+	Numero de membresia del propietario: 6 
+	Estado de membresia: 0 
+___________________________________________________________________________________
+	Codigo de propietario: 7 
+	Nombre de la propietario: Propietario7 
+	Numero de membresia del propietario: 7 
+	Estado de membresia: 1 
+___________________________________________________________________________________
+	Codigo de propietario: 8 
+	Nombre de la propietario: Propietario8 
+	Numero de membresia del propietario: 8 
+	Estado de membresia: 0 
+___________________________________________________________________________________
+	Codigo de propietario: 9 
+	Nombre de la propietario: Propietario9 
+	Numero de membresia del propietario: 9 
+	Estado de membresia: 1 
+___________________________________________________________________________________
+	Codigo de propietario: 10 
+	Nombre de la propietario: Propietario10 
+	Numero de membresia del propietario: 10 
+	Estado de membresia: 1 
+___________________________________________________________________________________
+	Codigo de propietario: 11 
+	Nombre de la propietario: Propietario11 
+	Numero de membresia del propietario: 11 
+	Estado de membresia: 0 
+___________________________________________________________________________________
+	Codigo de propietario: 12 
+	Nombre de la propietario: Propietario12 
+	Numero de membresia del propietario: 12 
+	Estado de membresia: 0 
+___________________________________________________________________________________
+	Codigo de propietario: 13 
+	Nombre de la propietario: Propietario13 
+	Numero de membresia del propietario: 13 
+	Estado de membresia: 1 
+___________________________________________________________________________________
+	Codigo de propietario: 14 
+	Nombre de la propietario: Propietario14 
+	Numero de membresia del propietario: 14 
+	Estado de membresia: 0 
+___________________________________________________________________________________
+	Codigo de propietario: 15 
+	Nombre de la propietario: Propietario15 
+	Numero de membresia del propietario: 15 
+	Estado de membresia: 1 
+___________________________________________________________________________________
+	Codigo de propietario: 333 
+	Nombre de la propietario: Propietario333 
+	Numero de membresia del propietario: 333 
+	Estado de membresia: 1 
+___________________________________________________________________________________
+	Codigo de propietario: 1515 
+	Nombre de la propietario: Propietario1515 
+	Numero de membresia del propietario: 1515 
+	Estado de membresia: 1 
+___________________________________________________________________________________

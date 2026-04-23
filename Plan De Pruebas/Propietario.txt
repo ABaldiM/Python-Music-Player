@@ -1,0 +1,27 @@
+1234;Juan Perez;1234;1
+45780;Carlos Mora;45780;1
+231;Maria Gonzalez;231;0
+50129;Ana Torres;50129;0
+654;Jose Patiño;654;1
+1234;Repetido;1234;1
+88547;Andres Baldi;88547;0
+79310;Carlos Mora;79310;0
+88547;Prueba;88547;0
+12345;Jose;12345;1
+1;Propietario;1;1
+2;Propietario2;2;0
+3;Propietario3;3;1
+4;Propietario4;4;0
+5;Propietario5;5;1
+6;Propietario6;6;0
+7;Propietario7;7;1
+8;Propietario8;8;0
+9;Propietario9;9;1
+10;Propietario10;10;1
+11;Propietario11;11;0
+12;Propietario12;12;0
+13;Propietario13;13;1
+14;Propietario14;14;0
+15;Propietario15;15;1
+333;Propietario333;333;1
+1515;Propietario1515;1515;1
