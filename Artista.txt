@@ -1,0 +1,26 @@
+1824;Miley Cirus;208
+1824;PruebaRepetida;208
+11534;Willy Colom;115
+18249;Lobito;124900
+1824;Bob Marley;9021
+620193;Pavaroti;62109
+1824;Shakyra;17757
+1;Artista;1
+2;Artista2;2
+3;Artista3;3
+4;Artista4;4
+5;Artista5;5
+6;Artista6;6
+7;Artista7;7
+8;Artista8;8
+9;Artista9;9
+10;Artista10;10
+11;Artista11;11
+12;Artista12;12
+13;Artista13;13
+14;Artista14;14
+15;Artista15;15
+333;Artista333;333
+16;Artista15;188
+1515;ArtistaX;222222
+1616;ArtistaX;222222
